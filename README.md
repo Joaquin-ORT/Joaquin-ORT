@@ -1,7 +1,7 @@
 ## Joaquin Rodriguez Pignataro
 
 Soy estudiante de Ingeniería en Sistemas en ORT Uruguay.  
-Actualmente estoy buscando oportunidades laborlaes donde pueda aplicar y desarrollar los conocimientos adquiridos durante la carrera.
+Actualmente estoy buscando oportunidades laborales donde pueda aplicar y desarrollar los conocimientos adquiridos durante la carrera.
 <!--
 **Joaquin-ORT/Joaquin-ORT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
